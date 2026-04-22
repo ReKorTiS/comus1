@@ -1,0 +1,4 @@
+192.168.1.66 - - [21/Apr/2026:20:29:33 -0700] "GET / HTTP/1.1" 200 1713 "http://prof.ru/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+192.168.1.66 - - [21/Apr/2026:20:29:34 -0700] "GET /public/tailwindcss.js HTTP/1.1" 200 66816 "http://etskcrf-m2.prof.ru/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+192.168.1.66 - - [21/Apr/2026:20:29:34 -0700] "GET /favicon.ico HTTP/1.1" 404 6851 "http://etskcrf-m2.prof.ru/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+192.168.1.66 - - [21/Apr/2026:20:33:39 -0700] "GET / HTTP/1.1" 200 1713 "http://prof.ru/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"

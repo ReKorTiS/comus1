@@ -1,0 +1,14 @@
+[2026-04-17 03:49:22] local.ERROR: There are no commands defined in the "generate" namespace. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\NamespaceNotFoundException(code: 0): There are no commands defined in the \"generate\" namespace. at /srv/users/tgeuveyh/etskcrf-m2/vendor/symfony/console/Application.php:694)
+[stacktrace]
+#0 /srv/users/tgeuveyh/etskcrf-m2/vendor/symfony/console/Application.php(743): Symfony\\Component\\Console\\Application->findNamespace()
+#1 /srv/users/tgeuveyh/etskcrf-m2/vendor/symfony/console/Application.php(298): Symfony\\Component\\Console\\Application->find()
+#2 /srv/users/tgeuveyh/etskcrf-m2/vendor/symfony/console/Application.php(195): Symfony\\Component\\Console\\Application->doRun()
+#3 /srv/users/tgeuveyh/etskcrf-m2/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(198): Symfony\\Component\\Console\\Application->run()
+#4 /srv/users/tgeuveyh/etskcrf-m2/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1235): Illuminate\\Foundation\\Console\\Kernel->handle()
+#5 /srv/users/tgeuveyh/etskcrf-m2/artisan(16): Illuminate\\Foundation\\Application->handleCommand()
+#6 {main}
+"} 
+[2026-04-17 04:21:18] local.ERROR: syntax error, unexpected token "/", expecting "]" {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): syntax error, unexpected token \"/\", expecting \"]\" at /run/user/1000/gvfs/smb-share:server=prof.ru,share=tgeuveyh,user=tgeuveyh/etskcrf-m2/app/Models/Category.php:13)
+[stacktrace]
+#0 {main}
+"} 

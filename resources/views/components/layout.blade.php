@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title>
-    <script src="tailwindcss.js"></script>
+    <script src="{{ asset('public/tailwindcss.js') }}"></script>
 </head>
 <body class="flex flex-col h-screen">
     <header class="bg-gray-900 text-gray-50 py-2">
         <div class="container mx-auto flex justify-between items-center">
             <a href="{{ route('home') }}" class="flex font-bold">
                 <span class="text-orange-400">Comus</span>
-                <span class="text-yellow-400">Shop</span>
+                <span class="text-yellow-400">Blog</span>
             </a>
             <nav>
                 <a href="{{ route('register') }}">Register</a>
