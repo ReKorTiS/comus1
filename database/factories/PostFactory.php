@@ -20,11 +20,13 @@ class PostFactory extends Factory
     {
         $name = fake()->unique()->realText(50);
         return [
+            'name' => $name,
             'slug' => Str::slug($name),
             'description' => fake()->realText(),
             'content' => fake()->text(1000),
             'user_id' => rand(2,3),
             'category_id' => rand(1,20),
+            'image' => asset('maxresdefault.jpg')
         ];
     }
 }
